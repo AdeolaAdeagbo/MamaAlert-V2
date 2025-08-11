@@ -80,6 +80,6 @@ MamaAlert is here to make sure **no mother or baby is left behind**.
 ## 📬 Contact
 
 **Project Lead:** Adeagbo Boluwatife Zainab  
-**Email:** [Your Email Here]  
-**LinkedIn:** [Your LinkedIn Here]  
+**Email:** adeagbozain50@gmail.com  
+**LinkedIn:** Boluwatife Adeagbo 
 **Live Demo:** [Insert Vercel Link Here]
