@@ -1,73 +1,85 @@
-# Welcome to your Lovable project
+# MamaAlert
 
-## Project info
+**MamaAlert** is a maternal emergency alert and postpartum care platform designed to reduce maternal and infant mortality in Nigeria and other low-resource settings.  
+The solution bridges the gap between **innovation** and **intervention** by enabling timely emergency response and continuous care from pregnancy through the first months after delivery.
 
-**URL**: https://lovable.dev/projects/6d89f93d-209b-4ec4-b106-e72322c0aa74
+---
 
-## How can I edit this code?
+## 🚑 Problem Statement
 
-There are several ways of editing your application.
+Nigeria accounts for over **20% of global maternal deaths**.  
+Up to **75% of these deaths** are caused by complications that could be treated with **timely emergency response**.  
+Delays in recognizing danger signs, locating open healthcare facilities, and contacting help cost countless lives.
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/6d89f93d-209b-4ec4-b106-e72322c0aa74) and start prompting.
+## 💡 Solution Overview
 
-Changes made via Lovable will be committed automatically to this repo.
+MamaAlert empowers expectant and new mothers by:
 
-**Use your preferred IDE**
+- **Flagging emergency symptoms automatically** when logged.
+- **Sending instant SMS alerts** with symptoms and GPS location to emergency contacts and healthcare providers.
+- **Helping users locate the nearest open healthcare facility** with contact details and operating hours.
+- **Switching seamlessly from pregnancy mode to postpartum mode** after delivery to continue supporting mother and child.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## ✨ Key Features
 
-Follow these steps:
+### **Pregnancy Mode**
+- Emergency symptom logging & AI-based risk flagging.
+- One-tap SMS alert system with location and symptom details.
+- Nearest facility finder with opening hours and contact info.
+- Myth-busting and maternal health tips (UNICEF-based).
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### **Postpartum & Baby Care Mode**
+- Automatic switch after birth registration.
+- Postpartum symptom tracking for the mother.
+- Breastfeeding tips and feeding guidance.
+- Infant vaccination schedule & reminder system.
+- Infant symptom logging and alert system.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 🌍 Accessibility & Inclusivity
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+- **Low-cost technology** — works with basic internet-enabled devices.
+- **Multilingual-ready** — future versions will support Yoruba, Hausa, Igbo, and Pidgin.
+- **Offline-friendly features** (facility directory & saved health tips).
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🛠 Tech Stack
 
-**Use GitHub Codespaces**
+- **Frontend:** React.js
+- **Backend:** Node.js / Express.js
+- **Database:** MongoDB
+- **Alerts & Messaging:** Twilio / Termii SMS API
+- **Deployment:** Vercel
+- **AI Components:** OpenAI (planned migration to LLaMA for cost efficiency)
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+## 🚀 Scalability
 
-This project is built with:
+Future plans include:
+- Voice-first access for non-literate users.
+- National network of healthcare responders linked to MamaAlert.
+- Integration with government health systems.
+- AI-driven risk prediction models for pregnancy and infancy.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
+## 📢 Call to Action
 
-Simply open [Lovable](https://lovable.dev/projects/6d89f93d-209b-4ec4-b106-e72322c0aa74) and click on Share -> Publish.
+Innovation alone cannot solve maternal mortality — **it must be paired with intervention**.  
+MamaAlert is here to make sure **no mother or baby is left behind**.
 
-## Can I connect a custom domain to my Lovable project?
+---
 
-Yes, you can!
+## 📬 Contact
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+**Project Lead:** Adeagbo Boluwatife Zainab  
+**Email:** [Your Email Here]  
+**LinkedIn:** [Your LinkedIn Here]  
+**Live Demo:** [Insert Vercel Link Here]
